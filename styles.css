@@ -764,6 +764,19 @@ h3 { font-size: 18px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.
 .demo-play:hover { transform: scale(1.06); }
 .demo-play.is-hidden { opacity: 0; pointer-events: none; }
 
+/* ---------- Video promo ---------- */
+.promo { border-top: 1px solid var(--line); }
+.promo-tight { padding-top: 0; border-top: 0; }
+.promo-frame { max-width: 1080px; }
+.promo-wrap { aspect-ratio: 16 / 9; }
+.promo-wrap video { object-fit: contain; }
+.promo-field { margin-bottom: 56px; border-color: rgba(159,179,90,.35); }
+.promo-play { inset: auto auto 22px 22px; margin: 0; width: auto; height: auto; padding: 12px 22px 12px 16px; gap: 10px; display: inline-flex; align-items: center;
+  border-radius: 999px; font-weight: 700; font-size: 16px; box-shadow: 0 0 0 8px rgba(232,160,32,.16), 0 12px 30px rgba(0,0,0,.5); }
+.promo-play svg { width: 22px; height: 22px; margin-left: 2px; }
+.promo-play small { font-weight: 500; opacity: .7; margin-left: 4px; font-size: 14px; }
+@media (max-width: 640px) { .promo-play { inset: auto auto 12px 12px; padding: 8px 14px 8px 10px; font-size: 14px; box-shadow: 0 0 0 5px rgba(232,160,32,.16); } .promo-play svg { width: 18px; height: 18px; } }
+
 /* ---------- Principi ---------- */
 .princ-grid { display: grid; gap: 48px; }
 .princ-photo { position: relative; border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 4 / 5; max-height: 640px; }

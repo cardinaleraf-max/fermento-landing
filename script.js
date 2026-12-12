@@ -256,7 +256,7 @@
   }
 
   // ---------- Video ----------
-  var lazyVideos = document.querySelectorAll('video[preload="none"]');
+  var lazyVideos = document.querySelectorAll('video[preload="none"]:not(.promo-video)');
   var vidObs = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) {
       if (e.isIntersecting && !reduced) {
@@ -290,6 +290,24 @@
       }, 400);
     });
   }
+
+  // ---------- Video promo (generale, agricolo) ----------
+  document.querySelectorAll('[data-promo]').forEach(function (wrap) {
+    var v = wrap.querySelector('video'), b = wrap.querySelector('.demo-play');
+    b.addEventListener('click', function () {
+      document.querySelectorAll('[data-promo] video').forEach(function (o) { if (o !== v) o.pause(); });
+      v.controls = true; v.play();
+    });
+    v.addEventListener('play', function () { b.classList.add('is-hidden'); });
+    v.addEventListener('pause', function () { if (!v.ended) b.classList.remove('is-hidden'); });
+    v.addEventListener('ended', function () {
+      if (document.fullscreenElement) document.exitFullscreen().catch(function () {});
+      else if (document.webkitFullscreenElement) document.webkitExitFullscreen();
+      else if (v.webkitDisplayingFullscreen) v.webkitExitFullScreen();
+      v.controls = false; v.load();
+      b.classList.remove('is-hidden');
+    });
+  });
 
   // ---------- Form demo ----------
   var form = document.getElementById('demo-form');

@@ -33,7 +33,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=9">
+  <link rel="stylesheet" href="styles.css?v=10">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 
   <script type="application/ld+json">
@@ -226,6 +226,25 @@
       </div>
     </div>
 
+    <!-- ============ VIDEO ============ -->
+    <section class="sec promo" id="video">
+      <div class="wrap">
+        <div class="sec-head sec-head-center" data-reveal>
+          <p class="eyebrow">Fermento in azione</p>
+          <h2>Il tuo birrificio <em>merita di meglio.</em></h2>
+          <p class="sec-lead">Magazzino a lotti, cotte in un clic, fusti, avvisi e Bira, l'assistente con l'intelligenza artificiale. Accendi l'audio.</p>
+        </div>
+        <div class="demo-frame promo-frame" data-reveal>
+          <div class="demo-video-wrap promo-wrap" data-promo>
+            <video class="promo-video" preload="none" playsinline poster="assets/poster-video-generale.webp">
+              <source src="assets/video-generale.mp4" type="video/mp4">
+            </video>
+            <button class="demo-play promo-play" aria-label="Guarda il video di Fermento"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Guarda il video <small>1:16</small></span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ GESTIONALE (bento) ============ -->
     <section class="sec" id="gestionale">
       <div class="wrap">
@@ -359,6 +378,15 @@
           <h2>Coltivi il tuo orzo? <em>Fermento parte dal campo.</em></h2>
           <p class="sec-lead">Per i birrifici agricoli c'è tutta la filiera: quaderno di campagna, semine, trattamenti, raccolte, calibratura e maltazione, fino alla bottiglia. Ogni passaggio è un lotto collegato al precedente. Se non ti serve resta spento e non lo vedi nemmeno.</p>
           <p class="sec-more"><a href="birrificio-agricolo/">Scopri il modulo agricolo <span aria-hidden="true">→</span></a></p>
+        </div>
+
+        <div class="demo-frame promo-frame promo-field" data-reveal>
+          <div class="demo-video-wrap promo-wrap" data-promo>
+            <video class="promo-video" preload="none" playsinline poster="assets/poster-video-birrificio-agricolo.webp">
+              <source src="assets/video-birrificio-agricolo.mp4" type="video/mp4">
+            </video>
+            <button class="demo-play promo-play" aria-label="Guarda il video del modulo agricolo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Guarda il video <small>1:32</small></span></button>
+          </div>
         </div>
 
         <div class="chain" id="chain" data-reveal>
@@ -763,6 +791,6 @@
   </footer>
 
   <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
-  <script src="script.js?v=9" defer></script>
+  <script src="script.js?v=10" defer></script>
 </body>
 </html>
