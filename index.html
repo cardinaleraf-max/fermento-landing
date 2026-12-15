@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Software gestionale per birrifici artigianali | Fermento</title>
-  <meta name="description" content="Software gestionale per birrifici artigianali e agricoli: magazzino a lotti, cotte, vendite, fusti e filiera dal campo alla bottiglia. Windows e Mac.">
+  <meta name="description" content="Software gestionale per birrifici artigianali e agricoli: magazzino a lotti, cotte, vendite, fusti, DDT e fatture elettroniche. Per Windows e Mac.">
   <meta name="author" content="Fermento">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://fermento-software.it/">
@@ -16,7 +16,7 @@
   <meta property="og:locale"      content="it_IT">
   <meta property="og:url"         content="https://fermento-software.it/">
   <meta property="og:title"       content="Fermento — Gestionale per birrifici artigianali">
-  <meta property="og:description" content="Magazzino, produzione e vendite. Tutto sul tuo computer. Con Bira, l'assistente AI che conosce il tuo birrificio.">
+  <meta property="og:description" content="Magazzino, cotte, vendite, DDT e fatture elettroniche. Tutto sul tuo computer, con Bira, l'assistente AI che conosce il tuo birrificio.">
   <meta property="og:image"            content="https://fermento-software.it/assets/og-image.jpg">
   <meta property="og:image:secure_url" content="https://fermento-software.it/assets/og-image.jpg">
   <meta property="og:image:type"       content="image/jpeg">
@@ -26,14 +26,14 @@
 
   <meta name="twitter:card"        content="summary_large_image">
   <meta name="twitter:title"       content="Fermento — Gestionale per birrifici artigianali">
-  <meta name="twitter:description" content="Magazzino, produzione e vendite. Tutto sul tuo computer.">
+  <meta name="twitter:description" content="Magazzino, cotte, vendite, DDT e fatture elettroniche. Tutto sul tuo computer.">
   <meta name="twitter:image"       content="https://fermento-software.it/assets/og-image.jpg">
 
   <script>document.documentElement.classList.add('js')</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="stylesheet" href="styles.css?v=11">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 
   <script type="application/ld+json">
@@ -66,20 +66,24 @@
         "@id": "https://fermento-software.it/#software",
         "name": "Fermento",
         "alternateName": "Fermento gestionale birrificio",
-        "description": "Gestionale desktop per birrifici artigianali e agricoli: magazzino materie prime a lotti, produzione e cotte, vendite, fusti, report e filiera agricola dal campo alla bottiglia, con l'assistente AI Bira.",
+        "description": "Gestionale desktop per birrifici artigianali e agricoli: magazzino materie prime a lotti, produzione e cotte, vendite, fusti, DDT, fatture elettroniche, incassi, report e filiera agricola dal campo alla bottiglia, con l'assistente AI Bira.",
         "applicationCategory": "BusinessApplication",
         "applicationSubCategory": "Gestionale per birrifici",
         "operatingSystem": "Windows, macOS",
-        "softwareVersion": "1.5.0",
+        "softwareVersion": "1.8.0",
         "inLanguage": "it-IT",
         "url": "https://fermento-software.it/",
         "image": "https://fermento-software.it/assets/og-image.jpg",
         "screenshot": "https://fermento-software.it/assets/screenshot.png",
         "featureList": [
-          "Magazzino materie prime a lotti con scarico FIFO",
+          "Magazzino materie prime a lotti, con scarico dal lotto che scade prima",
           "Cotte producibili dalle giacenze",
           "Ricette e modifiche ingredienti per singola cotta",
           "Vendite, clienti e gestione fusti",
+          "DDT in PDF numerati, dalla vendita",
+          "Fattura elettronica con file XML FatturaPA e invio dalla propria PEC",
+          "Fattura di fine mese da più DDT, note di credito e pro-forma",
+          "Scadenze e pagamenti da incassare, cliente per cliente",
           "Lotti degli imballi per HACCP",
           "Report su produzione e vendite",
           "Modulo agricolo: campi, semine, trattamenti, raccolte, calibratura e maltazione",
@@ -93,14 +97,16 @@
         "@type": "FAQPage",
         "@id": "https://fermento-software.it/#faq",
         "mainEntity": [
-          { "@type": "Question", "name": "Cos'è Fermento?", "acceptedAnswer": { "@type": "Answer", "text": "Fermento è un software gestionale per birrifici artigianali e agricoli. In un solo programma tieni magazzino delle materie prime a lotti, ricette, cotte, vendite, fusti e report. Con il modulo agricolo gestisci anche campi, raccolte e maltazione." } },
+          { "@type": "Question", "name": "Cos'è Fermento?", "acceptedAnswer": { "@type": "Answer", "text": "Fermento è un software gestionale per birrifici artigianali e agricoli. In un solo programma tieni magazzino delle materie prime a lotti, ricette, cotte, vendite, fusti, DDT, fatture elettroniche e report. Con il modulo agricolo gestisci anche campi, raccolte e maltazione." } },
           { "@type": "Question", "name": "Fermento funziona su Mac e su Windows?", "acceptedAnswer": { "@type": "Answer", "text": "Sì. Fermento è un programma desktop per Windows e Mac. Si installa sul computer e si aggiorna da solo all'avvio." } },
+          { "@type": "Question", "name": "Fermento fa DDT e fatture elettroniche?", "acceptedAnswer": { "@type": "Answer", "text": "Sì, dalla versione 1.8. Dal dettaglio di una vendita prepari il DDT in PDF e la fattura elettronica, anche una sola a fine mese per più DDT. La fattura la spedisci dalla tua PEC, la carichi sul portale dell'Agenzia delle Entrate o la passi al commercialista." } },
+          { "@type": "Question", "name": "Per fare le fatture cosa mi serve?", "acceptedAnswer": { "@type": "Answer", "text": "Il regime IVA ordinario e i dati del birrificio. Per spedirle da Fermento basta la PEC che hai già, senza altri abbonamenti. Gli altri regimi per ora non sono gestiti. La conservazione a norma non è compresa: puoi usare il servizio gratuito dell'Agenzia delle Entrate." } },
           { "@type": "Question", "name": "Dove vengono salvati i dati del birrificio?", "acceptedAnswer": { "@type": "Answer", "text": "Sul tuo computer. Il database è locale, senza cloud obbligatorio. I backup automatici vanno nella cartella che scegli, anche Google Drive o Dropbox." } },
           { "@type": "Question", "name": "Fermento è adatto a un birrificio agricolo?", "acceptedAnswer": { "@type": "Answer", "text": "Sì. Il modulo agricolo copre la filiera completa: campi e semine, trattamenti con tempo di carenza calcolato, raccolte, analisi e calibratura dell'orzo, maltazione e tracciabilità dal campo alla bottiglia. Se non ti serve resta spento." } },
           { "@type": "Question", "name": "Come funziona la tracciabilità dei lotti?", "acceptedAnswer": { "@type": "Answer", "text": "Ogni carico di materia prima diventa un lotto, ogni cotta scarica il magazzino partendo dal lotto più vecchio e ogni vendita sa da che cotta arriva. Puoi registrare anche i lotti di bottiglie, tappi e fusti per l'HACCP." } },
           { "@type": "Question", "name": "Posso sostituire Excel e i quaderni con Fermento?", "acceptedAnswer": { "@type": "Answer", "text": "Sì, è pensato per questo. Giacenze, ricette, cotte, clienti, fusti in giro e scadenze stanno in un solo programma, che ti avvisa quando una scorta è bassa o un lotto sta per scadere." } },
           { "@type": "Question", "name": "Cos'è Bira?", "acceptedAnswer": { "@type": "Answer", "text": "Bira è l'assistente AI di Fermento. Le fai domande in italiano e risponde con i dati del tuo birrificio. È in sola lettura e i dati di clienti e fornitori non lasciano il tuo computer." } },
-          { "@type": "Question", "name": "Posso provare Fermento gratis?", "acceptedAnswer": { "@type": "Answer", "text": "Sì. Fermento Demo è la versione completa con dati di esempio. Compila il modulo e ricevi il link per scaricarla entro 24 ore. La configurazione iniziale si fa insieme in circa mezz'ora." } }
+          { "@type": "Question", "name": "Posso provare Fermento gratis?", "acceptedAnswer": { "@type": "Answer", "text": "Sì. Fermento Demo è il programma con dati di esempio già dentro. Compila il modulo e ricevi il link per scaricarla entro 24 ore. La configurazione iniziale si fa insieme in circa mezz'ora." } }
         ]
       }
     ]
@@ -117,7 +123,8 @@
       <a href="#top" class="wordmark" aria-label="Fermento, torna su">FERMENTO</a>
       <nav class="nav" id="nav" aria-label="Navigazione principale">
         <a href="#gestionale">Gestionale</a>
-        <a href="#filiera">Filiera agricola <span class="nav-new">nuovo</span></a>
+        <a href="#documenti">DDT e fatture <span class="nav-new">nuovo</span></a>
+        <a href="#filiera">Filiera agricola</a>
         <a href="#bira">Bira</a>
         <a href="#demo">Demo</a>
       </nav>
@@ -137,13 +144,13 @@
 
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <a href="#filiera" class="release-pill">
-            <span class="release-tag">v1.5</span>
-            Novità: modulo agricolo
+          <a href="#documenti" class="release-pill">
+            <span class="release-tag">v1.8</span>
+            Novità: DDT e fatture elettroniche
             <span aria-hidden="true">→</span>
           </a>
           <h1>Il gestionale che il tuo birrificio <em>aspettava.</em></h1>
-          <p class="hero-lead">Magazzino, produzione, vendite e filiera agricola. Tutto sul tuo computer.</p>
+          <p class="hero-lead">Magazzino, cotte, vendite, DDT e fatture. Tutto sul tuo computer.</p>
           <div class="hero-ctas">
             <a href="#inizia" class="btn btn-amber btn-lg">Richiedi la demo gratuita</a>
             <a href="https://wa.me/393920287899" class="btn btn-ghost btn-lg" target="_blank" rel="noopener">
@@ -171,6 +178,7 @@
                 <span class="side-item"><i data-lucide="package"></i>Materie prime</span>
                 <span class="side-item"><i data-lucide="flask-conical"></i>Produzione</span>
                 <span class="side-item"><i data-lucide="shopping-cart"></i>Vendite</span>
+                <span class="side-item"><i data-lucide="file-text"></i>Documenti</span>
                 <span class="side-item"><i data-lucide="bar-chart-3"></i>Report</span>
                 <span class="side-group">Filiera agricola</span>
                 <span class="side-item"><i data-lucide="sprout"></i>Campi e semine</span>
@@ -179,11 +187,18 @@
               </aside>
               <div class="app-main">
                 <div class="app-crumb">DASHBOARD</div>
+                <div class="app-card">
+                  <div class="app-card-h">Da fare oggi</div>
+                  <ul class="today">
+                    <li class="is-late"><span>1 pagamento in ritardo <small>318,40 € da Osteria Bassa</small></span></li>
+                    <li><span>1 lotto di birra in scadenza <small>Scarlet 33 cl</small></span></li>
+                  </ul>
+                </div>
                 <div class="kpis">
-                  <div class="kpi"><span>Avvisi attivi</span><b data-count="7">0</b></div>
                   <div class="kpi"><span>Cotte in corso</span><b data-count="2">0</b></div>
-                  <div class="kpi"><span>In scadenza</span><b data-count="1">0</b></div>
-                  <div class="kpi kpi-tip"><span>Prossima cotta</span><em>Magda</em></div>
+                  <div class="kpi"><span>Vendite 30 giorni</span><b><i data-count="480">0</i> L</b></div>
+                  <div class="kpi"><span>Da incassare</span><b><i data-count="860">0</i> €</b></div>
+                  <div class="kpi"><span>Fusti dai clienti</span><b data-count="7">0</b></div>
                 </div>
                 <div class="app-card">
                   <div class="app-card-h">Cotte producibili <small>dalle giacenze attuali</small></div>
@@ -198,7 +213,7 @@
             <span class="bira-dot" aria-hidden="true"></span>
             <div>
               <strong>Bira</strong>
-              <p>Il Pilsner del lotto L-0412 scade il 18/11. Usalo nella prossima cotta di Magda.</p>
+              <p>Il Pilsner del lotto L-0412 scade il 18/01. Usalo nella prossima cotta di Magda.</p>
             </div>
           </div>
         </div>
@@ -279,7 +294,7 @@
               <div class="ui-head"><span>Avvisi</span><small>ordinati per priorità</small></div>
               <ul class="alerts">
                 <li class="a-high"><i data-lucide="alert-triangle"></i>Spalter sotto soglia: 0,8 kg</li>
-                <li class="a-mid"><i data-lucide="calendar-clock"></i>Pilsner L-0412 scade tra 23 giorni</li>
+                <li class="a-mid"><i data-lucide="calendar-clock"></i>Pilsner L-0412 scade il 18/01</li>
                 <li class="a-mid"><i data-lucide="beer"></i>Scarlet 33cl: 40 bottiglie in scadenza</li>
                 <li class="a-low"><i data-lucide="user-x"></i>Osteria Bassa non ordina da 60 giorni</li>
               </ul>
@@ -291,7 +306,6 @@
           </article>
 
           <article class="tile" data-reveal>
-            <span class="tag-new">Nuovo in 1.5</span>
             <div class="tile-ui">
               <div class="ui-head"><span>Nuova cotta · Magda</span><small>solo per questa cotta</small></div>
               <ul class="ingr">
@@ -309,16 +323,16 @@
 
           <article class="tile" data-reveal data-delay="1">
             <div class="tile-ui">
-              <div class="ui-head"><span>Malto Pale Ale · lotti</span><small>scarico FIFO</small></div>
+              <div class="ui-head"><span>Malto Pale Ale · lotti</span><small>per scadenza</small></div>
               <div class="fifo">
-                <div class="lot is-first"><span>F-2026-011</span><small>scade 12/12</small><b>18 kg</b><em>si usa per primo</em></div>
+                <div class="lot is-first"><span>F-2026-011</span><small>scade 28/12</small><b>18 kg</b><em>si usa per primo</em></div>
                 <div class="lot"><span>F-2026-019</span><small>scade 03/03</small><b>125 kg</b></div>
                 <div class="lot"><span>F-2026-024</span><small>scade 20/05</small><b>250 kg</b></div>
               </div>
             </div>
             <div class="tile-text">
-              <h3>Prima il lotto più vecchio.</h3>
-              <p>A ogni cotta e a ogni vendita. Niente sacchi dimenticati in fondo al magazzino.</p>
+              <h3>Prima il lotto che scade prima.</h3>
+              <p>Fermento lo propone a ogni cotta. Se in sala cotte ne hai usato un altro, lo cambi e il magazzino si sistema da solo.</p>
             </div>
           </article>
 
@@ -339,7 +353,6 @@
           </article>
 
           <article class="tile" data-reveal>
-            <span class="tag-new">Nuovo in 1.5</span>
             <div class="tile-ui">
               <div class="ui-head"><span>Confezionamento · M-26-14</span><small>lotti imballi</small></div>
               <div class="haccp">
@@ -370,11 +383,106 @@
       </div>
     </section>
 
+    <!-- ============ DDT E FATTURE ============ -->
+    <section class="sec docs" id="documenti">
+      <div class="wrap">
+        <div class="sec-head" data-reveal>
+          <p class="eyebrow">DDT e fatture elettroniche <span class="nav-new">nuovo</span></p>
+          <h2>Scrivi la vendita una volta. <em>Il resto è già compilato.</em></h2>
+          <p class="sec-lead">Dalla stessa vendita escono il DDT, la fattura elettronica e il conto di quanto ti devono. Con cliente, birre, lotti e prezzi già al loro posto.</p>
+          <p class="sec-more"><a href="ddt-fatture-birrificio/">Scopri DDT e fatture <span aria-hidden="true">→</span></a></p>
+        </div>
+
+        <ol class="flow" data-reveal>
+          <li>
+            <div class="sheet sheet-ui" role="img" aria-label="Esempio di vendita in Fermento con prezzi e pulsanti DDT e Fattura">
+              <div class="sh-top"><b>Vendita</b><span>15/12/2026</span></div>
+              <p class="sh-who"><small>Cliente</small>Pub Il Luppolo</p>
+              <div class="sh-row is-same"><span>Magda 33 cl<small>lotto M-26-14</small></span><span>24</span><span>2,40 €</span></div>
+              <div class="sh-row"><span>Scarlet, fusto 20 L<small>lotto S-26-11</small></span><span>2</span><span>78,00 €</span></div>
+              <div class="sh-btns"><span class="ui-btn">DDT</span><span class="ui-btn">Fattura</span></div>
+            </div>
+            <div class="flow-text">
+              <h3>Vendi, con il prezzo giusto.</h3>
+              <p>Fermento propone l'ultimo prezzo fatto a quel cliente, o il tuo prezzo base. I prezzi sono facoltativi.</p>
+            </div>
+          </li>
+          <li>
+            <div class="sheet sh-2" role="img" aria-label="Esempio di documento di trasporto preparato da Fermento">
+              <div class="sh-top"><b>Documento di trasporto</b><span>n. 48/2026</span></div>
+              <p class="sh-who"><small>Destinatario</small>Pub Il Luppolo, Via Roma 4, Bergamo</p>
+              <div class="sh-row is-same"><span>Magda 33 cl<small>lotto M-26-14</small></span><span>24</span></div>
+              <div class="sh-row"><span>Scarlet, fusto 20 L<small>lotto S-26-11</small></span><span>2</span></div>
+              <p class="sh-note">Causale: vendita. Trasporto a cura del mittente.</p>
+              <div class="sh-sign"><span>Firma conducente</span><span>Firma destinatario</span></div>
+            </div>
+            <div class="flow-text">
+              <h3>Consegni, con il DDT.</h3>
+              <p>Numerato, con il tuo logo e i lotti. Un PDF da stampare nelle copie che ti servono.</p>
+            </div>
+          </li>
+          <li>
+            <div class="sheet" role="img" aria-label="Esempio di fattura elettronica preparata da Fermento e consegnata dall'Agenzia delle Entrate">
+              <div class="sh-top"><b>Fattura</b><span>n. 112</span></div>
+              <p class="sh-who"><small>Cliente</small>Pub Il Luppolo</p>
+              <div class="sh-row is-same"><span>Magda 33 cl<small>lotto M-26-14</small></span><span>24</span><span>57,60 €</span></div>
+              <div class="sh-row"><span>Scarlet, fusto 20 L<small>lotto S-26-11</small></span><span>2</span><span>156,00 €</span></div>
+              <div class="sh-sum">
+                <div><span>Imponibile</span><span>213,60 €</span></div>
+                <div><span>IVA 22%</span><span>46,99 €</span></div>
+                <div class="sh-tot"><span>Totale</span><span>260,59 €</span></div>
+              </div>
+              <div class="sh-ok"><i data-lucide="check"></i>Consegnata dall'Agenzia</div>
+            </div>
+            <div class="flow-text">
+              <h3>Fatturi, subito o a fine mese.</h3>
+              <p>Una fattura per vendita, oppure una sola per tutti i DDT del mese. PDF per il cliente, file XML per l'Agenzia.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="bento">
+          <article class="tile t-wide" data-reveal>
+            <div class="tile-ui">
+              <div class="ui-head"><span>Da incassare</span><small>860,00 €</small></div>
+              <table class="ui-table due">
+                <thead><tr><th>Cliente</th><th>Scadenza</th><th>Importo</th></tr></thead>
+                <tbody>
+                  <tr class="is-late"><td>Osteria Bassa</td><td>in ritardo di 12 giorni</td><td>318,40 €</td></tr>
+                  <tr><td>Bar Centrale</td><td>09/01/2027</td><td>281,01 €</td></tr>
+                  <tr><td>Pub Il Luppolo</td><td>14/01/2027</td><td>260,59 €</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="tile-text">
+              <h3>Sai chi ti deve pagare.</h3>
+              <p>I ritardi sono in rosso e la Dashboard te li ricorda. Quando arriva il pagamento premi «Segna come pagata».</p>
+            </div>
+          </article>
+          <article class="tile" data-reveal data-delay="1">
+            <div class="tile-ui">
+              <div class="ui-head"><span>Come fai le fatture?</span></div>
+              <div class="haccp">
+                <span><i data-lucide="send"></i>Dalla tua PEC, diretta</span>
+                <span><i data-lucide="upload"></i>Sul portale dell'Agenzia</span>
+                <span><i data-lucide="user-check"></i>Le passi al commercialista</span>
+              </div>
+            </div>
+            <div class="tile-text">
+              <h3>Partono come vuoi tu.</h3>
+              <p>Con la PEC Fermento legge anche la risposta: consegnata o scartata, e in quel caso cosa correggere.</p>
+            </div>
+          </article>
+        </div>
+        <p class="footnote">Nomi e numeri sono di esempio. Le fatture funzionano con il regime IVA ordinario.</p>
+      </div>
+    </section>
+
     <!-- ============ FILIERA AGRICOLA ============ -->
     <section class="sec paper" id="filiera">
       <div class="wrap">
         <div class="sec-head" data-reveal>
-          <p class="eyebrow eyebrow-field"><span class="pill-new">Nuovo</span> Gestionale per birrificio agricolo</p>
+          <p class="eyebrow eyebrow-field">Gestionale per birrificio agricolo</p>
           <h2>Coltivi il tuo orzo? <em>Fermento parte dal campo.</em></h2>
           <p class="sec-lead">Per i birrifici agricoli c'è tutta la filiera: quaderno di campagna, semine, trattamenti, raccolte, calibratura e maltazione, fino alla bottiglia. Ogni passaggio è un lotto collegato al precedente. Se non ti serve resta spento e non lo vedi nemmeno.</p>
           <p class="sec-more"><a href="birrificio-agricolo/">Scopri il modulo agricolo <span aria-hidden="true">→</span></a></p>
@@ -555,7 +663,7 @@
           <div class="chat-body" id="chat-body">
             <div class="msg msg-u" data-seq>Posso fare una cotta di Magda questa settimana?</div>
             <div class="tools" data-seq><span>cotte_producibili</span><span>giacenze_materie_prime</span></div>
-            <div class="msg msg-b" data-seq>Sì, ne puoi fare <b>3</b>. Il limite è il Belgian Aromatic: 14 kg in magazzino, 4,5 kg a cotta. Il Pilsner del lotto L-0412 scade il 18/11, conviene usarlo adesso.</div>
+            <div class="msg msg-b" data-seq>Sì, ne puoi fare <b>3</b>. Il limite è il Belgian Aromatic: 14 kg in magazzino, 4,5 kg a cotta. Il Pilsner del lotto L-0412 scade il 18/01, conviene usarlo adesso.</div>
             <div class="msg msg-u" data-seq>Da che campo arriva il malto della cotta M-26-09?</div>
             <div class="tools" data-seq><span>tracciabilita</span></div>
             <div class="msg msg-b" data-seq>
@@ -576,7 +684,7 @@
         <div class="privacy" data-reveal>
           <div class="privacy-text">
             <h3>I dati dei tuoi clienti non escono dal computer.</h3>
-            <p>Prima di ogni domanda, Fermento sostituisce clienti e fornitori con un codice. Contatti, partite IVA, indirizzi e note non partono mai: se ne trova uno, la richiesta si ferma. Il nome vero torna solo sul tuo schermo.</p>
+            <p>Prima di ogni domanda, Fermento sostituisce clienti e fornitori con un codice. Contatti, partite IVA, indirizzi e note non partono mai: se ne trova uno, la richiesta si ferma. Anche prezzi e importi delle fatture restano fuori. Il nome vero torna solo sul tuo schermo.</p>
           </div>
           <div class="privacy-demo" aria-label="Esempio: cosa resta sul PC e cosa riceve Bira">
             <div class="pv-col">
@@ -641,6 +749,8 @@
             <div><dt>Backup da soli</dt><dd>Copia automatica nella cartella che scegli, anche Google Drive o Dropbox. Decidi tu quante conservarne.</dd></div>
             <div><dt>Si aggiorna da solo</dt><dd>Le nuove versioni si installano all'avvio. Niente file da scaricare.</dd></div>
             <div><dt>Storico che non si perde</dt><dd>Modifichi una ricetta e le cotte passate restano com'erano. Sai con cosa hai prodotto ogni lotto, anche anni dopo.</dd></div>
+            <div><dt>La guida è dentro</dt><dd>«Come funziona» mostra il percorso della birra una tappa alla volta, con il pulsante che apre la schermata giusta.</dd></div>
+            <div><dt>Ti dice da dove iniziare</dt><dd>La Dashboard si apre con le cose da fare oggi: pagamenti in ritardo, scadenze, scorte da riordinare.</dd></div>
             <div><dt>Su misura</dt><dd>Birre, formati, soglie, shelf life, parametri delle fasi di maltazione: si cambia tutto dalle Impostazioni.</dd></div>
             <div><dt>Chiaro o scuro</dt><dd>Tema scuro per la sera in sala cotta, tema chiaro per l'ufficio. Un clic.</dd></div>
           </dl>
@@ -659,11 +769,19 @@
         <div class="faq-list" data-reveal>
           <details>
             <summary>Cos'è Fermento?</summary>
-            <p>Fermento è un software gestionale per birrifici artigianali e agricoli. In un solo programma tieni magazzino delle materie prime a lotti, ricette, cotte, vendite, fusti e report. Con il modulo agricolo gestisci anche campi, raccolte e maltazione.</p>
+            <p>Fermento è un software gestionale per birrifici artigianali e agricoli. In un solo programma tieni magazzino delle materie prime a lotti, ricette, cotte, vendite, fusti, DDT, fatture elettroniche e report. Con il modulo agricolo gestisci anche campi, raccolte e maltazione.</p>
           </details>
           <details>
             <summary>Fermento funziona su Mac e su Windows?</summary>
             <p>Sì. Fermento è un programma desktop per Windows e Mac. Si installa sul computer e si aggiorna da solo all'avvio.</p>
+          </details>
+          <details>
+            <summary>Fermento fa DDT e fatture elettroniche?</summary>
+            <p>Sì, dalla versione 1.8. Dal dettaglio di una vendita prepari il DDT in PDF e la fattura elettronica, anche una sola a fine mese per più DDT. La fattura la spedisci dalla tua PEC, la carichi sul portale dell'Agenzia delle Entrate o la passi al commercialista. <a href="ddt-fatture-birrificio/">Scopri DDT e fatture</a>.</p>
+          </details>
+          <details>
+            <summary>Per fare le fatture cosa mi serve?</summary>
+            <p>Il regime IVA ordinario e i dati del birrificio. Per spedirle da Fermento basta la PEC che hai già, senza altri abbonamenti. Gli altri regimi per ora non sono gestiti. La conservazione a norma non è compresa: puoi usare il servizio gratuito dell'Agenzia delle Entrate.</p>
           </details>
           <details>
             <summary>Dove vengono salvati i dati del birrificio?</summary>
@@ -687,7 +805,7 @@
           </details>
           <details>
             <summary>Posso provare Fermento gratis?</summary>
-            <p>Sì. Fermento Demo è la versione completa con dati di esempio. Compila il modulo e ricevi il link per scaricarla entro 24 ore. La configurazione iniziale si fa insieme in circa mezz'ora.</p>
+            <p>Sì. Fermento Demo è il programma con dati di esempio già dentro. Compila il modulo e ricevi il link per scaricarla entro 24 ore. La configurazione iniziale si fa insieme in circa mezz'ora.</p>
           </details>
         </div>
       </div>
@@ -700,7 +818,7 @@
           <p class="eyebrow">Come iniziare</p>
           <h2>Tre passi, <em>e sei operativo.</em></h2>
           <ol class="steps">
-            <li><span>1</span><div><h3>Provalo con la demo</h3><p>Ti mando Fermento Demo: la versione completa con dati di esempio. Lo esplori quando vuoi, senza impegno.</p></div></li>
+            <li><span>1</span><div><h3>Provalo con la demo</h3><p>Ti mando Fermento Demo, il programma con dati di esempio già dentro. Lo esplori quando vuoi, senza impegno.</p></div></li>
             <li><span>2</span><div><h3>Lo configuriamo insieme</h3><p>Installazione, licenza, prime birre e ricette, backup. Mezz'ora in call e parti.</p></div></li>
             <li><span>3</span><div><h3>Mi scrivi quando serve</h3><p>Gli aggiornamenti arrivano da soli. Per qualsiasi dubbio c'è WhatsApp, e rispondo io.</p></div></li>
           </ol>
@@ -782,15 +900,16 @@
       <span class="wordmark wordmark-sm">FERMENTO</span>
       <nav class="footer-nav" aria-label="Pagine">
         <a href="./">Gestionale birrificio</a>
+        <a href="ddt-fatture-birrificio/">DDT e fatture per birrifici</a>
         <a href="birrificio-agricolo/">Gestionale birrificio agricolo</a>
         <a href="#faq">Domande frequenti</a>
       </nav>
-      <span>v1.5.0 · © 2026 · Tutti i diritti riservati</span>
+      <span>v1.8.0 · © 2026 · Tutti i diritti riservati</span>
       <span>Powered by <a href="https://127hub.it" target="_blank" rel="noopener">127HUB</a></span>
     </div>
   </footer>
 
   <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
-  <script src="script.js?v=10" defer></script>
+  <script src="script.js?v=11" defer></script>
 </body>
 </html>

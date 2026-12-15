@@ -33,7 +33,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=10">
+  <link rel="stylesheet" href="../styles.css?v=11">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 
   <script type="application/ld+json">
@@ -65,6 +65,7 @@
           { "@type": "Question", "name": "Cosa gestisce il modulo agricolo di Fermento?", "acceptedAnswer": { "@type": "Answer", "text": "Campi e semine, operazioni di campo come concimazioni, trattamenti, lavorazioni e irrigazioni, raccolte, analisi e calibratura dell'orzo, maltazione e tracciabilità completa dal campo alla bottiglia." } },
           { "@type": "Question", "name": "Fermento calcola il tempo di carenza dei fitofarmaci?", "acceptedAnswer": { "@type": "Answer", "text": "Sì. Per ogni trattamento Fermento calcola la fine del tempo di carenza e, quando registri la raccolta, controlla che sia rispettato. Se la data cade dentro la carenza te lo segnala prima di salvare." } },
           { "@type": "Question", "name": "Posso gestire anche il luppolo che coltivo?", "acceptedAnswer": { "@type": "Answer", "text": "Sì. Per ogni campo e stagione registri cosa hai seminato, orzo o luppolo, con varietà, data ed ettari. Ogni raccolta diventa un lotto in magazzino collegato al campo da cui viene." } },
+          { "@type": "Question", "name": "Un birrificio agricolo può fare DDT e fatture con Fermento?", "acceptedAnswer": { "@type": "Answer", "text": "I DDT sì, sempre. Le fatture elettroniche funzionano con il regime IVA ordinario: il regime speciale agricolo per ora non è gestito. Chiedi al commercialista qual è il tuo prima di fare la prima fattura." } },
           { "@type": "Question", "name": "Se non coltivo, devo usare il modulo agricolo?", "acceptedAnswer": { "@type": "Answer", "text": "No. Il modulo si accende da Impostazioni, Parametri, Moduli aggiuntivi. Se non ti serve resta spento e non lo vedi. Se lo spegni dopo averlo usato, i dati restano salvati." } }
         ]
       }
@@ -81,7 +82,8 @@
       <a href="../" class="wordmark" aria-label="Fermento, torna alla home">FERMENTO</a>
       <nav class="nav" id="nav" aria-label="Navigazione principale">
         <a href="../#gestionale">Gestionale</a>
-        <a href="./" aria-current="page">Birrificio agricolo <span class="nav-new">nuovo</span></a>
+        <a href="../ddt-fatture-birrificio/">DDT e fatture <span class="nav-new">nuovo</span></a>
+        <a href="./" aria-current="page">Birrificio agricolo</a>
         <a href="../#bira">Bira</a>
         <a href="../#faq">Domande</a>
       </nav>
@@ -98,7 +100,7 @@
         <nav class="crumbs" aria-label="Sei qui">
           <a href="../">Fermento</a><span aria-hidden="true">/</span><span>Birrificio agricolo</span>
         </nav>
-        <p class="eyebrow eyebrow-field"><span class="pill-new">Nuovo in 1.5</span> Modulo agricolo</p>
+        <p class="eyebrow eyebrow-field">Modulo agricolo</p>
         <h1>Il gestionale per il birrificio agricolo. <em>Dal campo alla bottiglia.</em></h1>
         <p class="sec-lead">Se coltivi orzo o luppolo, Fermento tiene insieme tutta la filiera: quaderno di campagna, trattamenti, raccolte, calibratura, maltazione e cotte. Ogni passaggio è un lotto collegato al precedente, così sai sempre da che campo arriva ogni birra.</p>
         <div class="hero-ctas">
@@ -209,6 +211,10 @@
             <p>Sì. Per ogni campo e stagione registri cosa hai seminato, orzo o luppolo, con varietà, data ed ettari. Ogni raccolta diventa un lotto in magazzino collegato al campo da cui viene.</p>
           </details>
           <details>
+            <summary>Un birrificio agricolo può fare DDT e fatture con Fermento?</summary>
+            <p>I DDT sì, sempre. Le fatture elettroniche funzionano con il regime IVA ordinario: il regime speciale agricolo per ora non è gestito. Chiedi al commercialista qual è il tuo prima di fare la prima fattura. <a href="../ddt-fatture-birrificio/">Scopri DDT e fatture</a>.</p>
+          </details>
+          <details>
             <summary>Se non coltivo, devo usare il modulo agricolo?</summary>
             <p>No. Il modulo si accende da Impostazioni, Parametri, Moduli aggiuntivi. Se non ti serve resta spento e non lo vedi. Se lo spegni dopo averlo usato, i dati restano salvati.</p>
           </details>
@@ -220,7 +226,7 @@
     <section class="sec cta-band">
       <div class="wrap" data-reveal>
         <h2>Vedi la tua filiera <em>in Fermento.</em></h2>
-        <p class="sec-lead">Fermento Demo è la versione completa con dati di esempio, modulo agricolo compreso. Ti mando il link entro 24 ore.</p>
+        <p class="sec-lead">Fermento Demo è il programma con dati di esempio già dentro, modulo agricolo compreso. Ti mando il link entro 24 ore.</p>
         <div class="hero-ctas">
           <a href="../#inizia" class="btn btn-amber btn-lg">Richiedi la demo gratuita</a>
           <a href="../" class="btn btn-ghost btn-lg">Scopri tutto il gestionale</a>
@@ -235,15 +241,16 @@
       <span class="wordmark wordmark-sm">FERMENTO</span>
       <nav class="footer-nav" aria-label="Pagine">
         <a href="../">Gestionale birrificio</a>
+        <a href="../ddt-fatture-birrificio/">DDT e fatture per birrifici</a>
         <a href="./">Gestionale birrificio agricolo</a>
         <a href="../#faq">Domande frequenti</a>
       </nav>
-      <span>v1.5.0 · © 2026 · Tutti i diritti riservati</span>
+      <span>v1.8.0 · © 2026 · Tutti i diritti riservati</span>
       <span>Powered by <a href="https://127hub.it" target="_blank" rel="noopener">127HUB</a></span>
     </div>
   </footer>
 
   <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
-  <script src="../script.js?v=10" defer></script>
+  <script src="../script.js?v=11" defer></script>
 </body>
 </html>
