@@ -1067,4 +1067,7 @@ fieldset.f-group legend { margin-bottom: 7px; }
     border-bottom-color: var(--line);
     transition: none;
   }
+  /* La grana è un livello fisso a tutto schermo sopra l'header: Safari lo vede
+     per primo al bordo alto e, essendo trasparente, mostra il sito che scorre. */
+  body::after { display: none; }
 }
