@@ -1056,3 +1056,15 @@ fieldset.f-group legend { margin-bottom: 7px; }
 .need dl > div { padding: 16px 0; border-top: 1px solid var(--line); }
 .need dt { font-weight: 600; }
 .need dd { color: var(--muted); margin-top: 2px; }
+
+/* Mobile: header pieno e opaco. Safari iOS 26 colora la zona della barra di stato
+   copiando lo sfondo dell'header fisso solo se è un colore pieno: con trasparenza
+   o blur mostra il sito che scorre sopra l'header. */
+@media (max-width: 899px) {
+  .site-header, .site-header.is-scrolled, .site-header.is-solid {
+    background: #0B0B10;
+    backdrop-filter: none; -webkit-backdrop-filter: none;
+    border-bottom-color: var(--line);
+    transition: none;
+  }
+}
